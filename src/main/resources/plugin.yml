@@ -1,0 +1,12 @@
+name: HypixelSkyblock
+version: ${project.version}
+main: dev.icxd.skyblock.SkyblockPlugin
+api-version: "1.21"
+author: icxd
+description: Skyblock-style plugin foundation with profile system
+softdepend: [SlimeWorldManager]
+commands:
+  profile:
+    description: Manage Skyblock profiles
+    usage: /profile <list|info|create|select|rank>
+    aliases: [profiles]

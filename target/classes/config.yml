@@ -1,0 +1,25 @@
+mongo:
+  uri: "mongodb://localhost:27017"
+  database: "hypixel_skyblock"
+
+redis:
+  host: "localhost"
+  port: 6379
+  password: ""
+
+cache:
+  ttl-seconds: 120
+
+onboarding:
+  default-profile-name: "Apple"
+  default-island-template: "starter"
+
+profile-switch:
+  cooldown-seconds: 5
+  combat-tag-seconds: 15
+
+islands:
+  storage-mode: "bukkit" # bukkit | slime
+  asp-mongo-collection: "slime_worlds"
+  idle-unload-seconds: 300
+  unload-check-seconds: 30

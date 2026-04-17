@@ -1,0 +1,11 @@
+---
+description: One git commit per logical change; never bundle unrelated work.
+alwaysApply: true
+---
+
+# Git commits
+
+- Make **exactly one git commit per logical change**. Do not combine unrelated edits, refactors, or features in a single commit.
+- When work spans multiple layers (e.g. lexer, parser, sema), either split into separate commits in order, or finish one vertical slice and commit before starting the next.
+- Each commit message should describe **that change only**, in clear, complete sentences.
+- After completing a logical unit of work, **commit before** moving on unless the user explicitly asks otherwise.
